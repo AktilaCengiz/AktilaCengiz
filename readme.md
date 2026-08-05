@@ -7,7 +7,7 @@
 <br>
 
 [![Website](https://img.shields.io/badge/venosastudio.com-2B3445?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venosastudio.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2B3445?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aktila-cengiz/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2B3445?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/KULLANICI-ADIN)
 [![Instagram](https://img.shields.io/badge/Instagram-2B3445?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/aktila)
 [![Discord](https://img.shields.io/badge/Discord-2B3445?style=for-the-badge&logo=discord&logoColor=white)](http://discord.gg/MFdzWrXcHG)
 [![Mail](https://img.shields.io/badge/Contact-2B3445?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aktila@venosastudio.com)
@@ -178,14 +178,7 @@ Custom CRM built for a CNC manufacturing company, covering their sales pipeline 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AktilaCengiz&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=64B5F6&icon_color=64B5F6&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AktilaCengiz&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=64B5F6&text_color=c9d1d9&langs_count=8" />
-
 <img src="https://streak-stats.demolab.com?user=AktilaCengiz&theme=github-dark-blue&hide_border=true&background=0D1117&ring=64B5F6&fire=64B5F6&currStreakLabel=64B5F6&short_numbers=true&exclude_days=Sun" />
-
-
-<img src="https://github-profile-trophy.vercel.app/?username=AktilaCengiz&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
-
 
 </div>
 

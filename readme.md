@@ -7,7 +7,7 @@
 <br>
 
 [![Website](https://img.shields.io/badge/venosastudio.com-2B3445?style=for-the-badge&logo=googlechrome&logoColor=white)](https://venosastudio.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2B3445?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/KULLANICI-ADIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2B3445?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aktila-cengiz/)
 [![Instagram](https://img.shields.io/badge/Instagram-2B3445?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/aktila)
 [![Discord](https://img.shields.io/badge/Discord-2B3445?style=for-the-badge&logo=discord&logoColor=white)](http://discord.gg/MFdzWrXcHG)
 [![Mail](https://img.shields.io/badge/Contact-2B3445?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aktila@venosastudio.com)
@@ -168,6 +168,7 @@ Custom CRM built for a CNC manufacturing company, covering their sales pipeline 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
 ![Yarn](https://img.shields.io/badge/Yarn-2C8EBB?style=flat-square&logo=yarn&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
@@ -182,15 +183,9 @@ Custom CRM built for a CNC manufacturing company, covering their sales pipeline 
 
 <img src="https://streak-stats.demolab.com?user=AktilaCengiz&theme=github-dark-blue&hide_border=true&background=0D1117&ring=64B5F6&fire=64B5F6&currStreakLabel=64B5F6&short_numbers=true&exclude_days=Sun" />
 
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=WAKATIME-KULLANICI-ADIN&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=64B5F6&text_color=c9d1d9&custom_title=Weekly%20Coding%20Time" />
 
 <img src="https://github-profile-trophy.vercel.app/?username=AktilaCengiz&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AktilaCengiz/AktilaCengiz/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AktilaCengiz/AktilaCengiz/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/AktilaCengiz/AktilaCengiz/output/github-snake.svg" />
-</picture>
 
 </div>
 

@@ -26,7 +26,7 @@ Most of what I ship runs on **React, React Native (Expo), Node.js and MongoDB**,
 
 **Currently working on**
 - **Cupetto**: a multi-tenant platform for cafés (POS, recipes and stock, staff and shifts, cash closing and a customer app)
-- **Eggspire**: an ad-free dragon-raising strategy game built with Godot
+- **Tuskfire**: a cozy Ice Age survival game for iOS and Android, built with Godot
 - Growing **Vendevu** and **Yurt Pusula**
 
 ---
@@ -100,13 +100,13 @@ Multi-tenant café platform: point of sale, recipes and stock, staff and shifts,
 </td>
 <td width="50%" valign="top">
 
-#### Eggspire
-![In Development](https://img.shields.io/badge/In%20Development-F6A564?style=flat-square)
+#### Tuskfire
+![Coming Soon](https://img.shields.io/badge/Coming%20Soon-F6A564?style=flat-square)
 ![Game](https://img.shields.io/badge/Game-64B5F6?style=flat-square)
 
-Ad-free mobile strategy game: hatch and raise dragons, build up your island and battle bandit islands.
+A cozy Ice Age survival game for iOS and Android: hunt mammoths, keep the fire alive and defend your camp. One-finger controls, 13 languages and cloud saves.
 
-`Godot · GDScript · Nakama`
+`Godot · GDScript · iOS · Android`
 
 </td>
 </tr>
